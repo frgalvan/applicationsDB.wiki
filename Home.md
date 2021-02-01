@@ -27,10 +27,10 @@ This was the first addition to the program's initial version.  When a company re
 
 ## 4. Show all pending applications
 
-<p float="left">
-  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img7.png" width="500px" align="middle"/>
-  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img8.png" width="570px" align="middle"/>
-</p>
+<p align="middle">
+  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img7.png" width="49%" />
+  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img8.png" width="49%" />
+</p
 
 As my DB expanded, I found myself frequently querying the entire table.   I decided Python should handle that too.  This wasn't as straight-forward as I assumed since there wasn't a way to set `.mode`  and  `.headers` options for the SQLite query via Python (at least, I couldn't figure out how to do it).  The solution was to manually format and print the query's results. When the user selects this option, a sub-menu prompts them to choose between sorting their table by `company_name` or `date_applied`.  I added a number identifier to the output for enhanced readability.
 
