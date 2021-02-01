@@ -23,7 +23,7 @@ _Note: There is no error checking. So if you enter a "New submission" without fi
   <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img6.png" width="49%" />
 </p>
 
-This was the first addition to the program's initial version.  When a company responded with the closure of denial, I had to manually set the entry's `is_denied` attribute to "true" using SQLite alone. I decided to add this functionality to my program for convenience.
+This was the first addition to the program's initial version.  When a company responded with a denial, I had to manually set the entry's `is_denied` attribute to "true" using SQLite alone. I decided to add this functionality to my program for convenience.
 
 ## 4. Show all pending applications
 
