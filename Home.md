@@ -18,8 +18,8 @@ _Note: There is no error checking. So if you enter a "New submission" without fi
 
 ## 3. Application denied
 <p>
-  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img5.png" width="500px" align="middle"/>
-  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img6.png" width="500px" align="middle"/>
+  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img5.png" width="500px" />
+  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img6.png" width="500px" />
 </p>
 
 This was the first addition to the program's initial version.  When a company responded with the closure of denial, I had to manually set the entry's `is_denied` attribute to "true" using SQLite alone. I decided to add this functionality to my program for convenience.
