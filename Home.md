@@ -19,8 +19,8 @@ _Note: There is no error checking. So if you enter a "New submission" without fi
 ## 3. Application denied
 
 <p float="left" >
-  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img5.png" width="500px" />
-  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img6.png" width="500px" />
+  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img5.png" width="50%" />
+  <img src= "https://github.com/frgalvan/applicationsDB/blob/main/venv/img6.png" width="50%" />
 </p>
 
 
