@@ -14,8 +14,6 @@ Unfortunately, the current implementation requires the spelling be verbatim.  I'
 
 This is how the DB is populated.
 
-_Note: There is no error checking. So if you enter a "New submission" without first checking if that company already has table entry, you will overwrite the original entry._
-
 ## 3. Application denied
 
 <p align="middle" >
